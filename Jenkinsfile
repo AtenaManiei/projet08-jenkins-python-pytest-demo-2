@@ -57,9 +57,7 @@ pipeline {
 
         // -------- CD : build + push Docker Hub (uniquement sur main) --------
         stage('Build & Push Docker Hub') {
-            when {
-                branch 'main'
-            }
+            
             steps {
                 // 'dockerhub' = identifiants (username + token) créés dans Jenkins.
                 withCredentials([usernamePassword(
