@@ -15,7 +15,7 @@ pipeline {
     options {
         // Garde les 10 derniers builds seulement.
         buildDiscarder(logRotator(numToKeepStr: '10'))
-        timestamps()
+        
     }
 
     stages {
